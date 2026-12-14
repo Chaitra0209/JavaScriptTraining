@@ -112,9 +112,9 @@ console.log(typeof email); // string
 
 let location = `USA`;
 console.log(location); //USA
-console.log.(typeof location); //USA
+console.log(typeof location); //USA
 
-let ch='p';\
+let ch='p';
 console.log(ch); //p
 console.log(typeof ch); //string
 
