@@ -37,5 +37,3 @@ let test3=()=>{ console.log("Arrow function is calling....");};
 //call
 test3();
 console.log(typeof test3);//function
-
-
