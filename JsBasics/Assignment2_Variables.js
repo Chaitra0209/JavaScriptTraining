@@ -187,3 +187,57 @@ function test() {
 }
 
 test();
+
+
+// My self-revision
+//Backtick
+let fname = `Chaitra`;
+console.log(`First name is : ${fname}`);
+console.log(typeof fname);
+
+let person = {
+    id: 101,
+    fname : "Chaitra"
+}
+console.log(person);
+console.log(typeof person);
+person.address;
+console.log(person);
+person.address = "Bengaluru";
+person.fname="Sanju";
+console.log(person);
+delete person.id;
+console.log(person);
+
+//Symbol() ==> use case / usage
+let employee = {
+    empName : "Chai",
+    empId: 68687
+}
+
+//The above employee Chai works in 2 projects
+//One of them is HR Application - assign pid of 101
+employee.pid=101;
+
+//Another project is Payroll Application - assign pid of 201
+employee.pid=201;
+
+console.log(employee);
+
+let hrAppId=Symbol("pid");
+let payrollAppId=Symbol("pid");
+
+employee[hrAppId]=101;
+employee[payrollAppId]=201;
+console.log(employee);
+
+let x = 10;
+function abc()
+{
+    let x=20;
+     console.log(x)
+}
+console.log(x);
+abc(); 
+
+

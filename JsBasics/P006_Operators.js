@@ -63,3 +63,66 @@ let a="";
 console.log(Boolean(a));//true
 //"" or " " value in number 0
 console.log(Number(a));//0
+
+console.log("-----------Unary Operators------------");
+/*
+Increment (++)
+1. Pre-increment  ++number: number = number+1 
+Value will increment first and then we will use it. 
+
+2.Post increment number++ : number = number +1 
+Value will be used first and then incremented
+
+Decrement (--)
+1.Pre decrement  --num: num = num-1
+Value will decrement first and then is used.
+
+2. Post decrement num-- : num = num-1
+Value will be used first and then decremented.
+
+*/
+
+//Pre increment operation
+let x=100;
+console.log(x); //100
+console.log(++x); //101
+
+//post increment
+let y=200;
+console.log(y); //200
+console.log(y++); //200
+console.log(y);
+
+//pre decrement
+let u=300;
+console.log(u); //300
+console.log(--u); //299
+
+//post decrement
+let w=45;
+console.log(w); //45
+console.log(w--); // 45
+console.log(w); //44
+
+let i=89;
+let j=i++;
+console.log(i); // 90
+console.log(j); //89
+
+let c=47;
+let d=c++;
+console.log(c); //48
+console.log(d); //47
+
+
+
+
+
+
+
+
+
+
+
+
+

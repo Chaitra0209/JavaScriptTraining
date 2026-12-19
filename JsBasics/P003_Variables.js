@@ -231,9 +231,9 @@ function test1()
    }
    console.log(a); //30
 }
-
+console.log(a); // 10
 test1();
-console.log(a); //10
+//console.log(a); //10
 
 console.log("-------------------------");
 
