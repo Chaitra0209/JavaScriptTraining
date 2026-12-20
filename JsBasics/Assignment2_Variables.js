@@ -240,4 +240,4 @@ function abc()
 console.log(x);
 abc(); 
 
-
+console.log(undefined+1);
